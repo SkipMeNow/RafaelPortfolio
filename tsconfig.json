@@ -9,5 +9,6 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["src", "src/utils"]
+  "include": ["src", "src/utils", "prisma/prisma.ts", "prisma/queries.ts"],
+  "exclude": ["node_modules"]
 }

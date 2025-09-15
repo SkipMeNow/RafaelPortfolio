@@ -2,15 +2,19 @@
   "name": "vite-project",
   "private": true,
   "version": "0.0.0",
-  "type": "module",
+  "type": "commonjs",
   "scripts": {
-    "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "queries": "ts-node --esm prisma/prisma.ts",
+    "dev": "tsx watch /prisma/prisma.ts",
+    "start": "tsx prisma/prisma.ts"
   },
   "dependencies": {
     "@fontsource/roboto": "^5.2.6",
+    "@prisma/client": "^6.16.1",
+    "@prisma/extension-accelerate": "^2.0.2",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.12",
     "gh-pages": "^6.3.0",
@@ -27,6 +31,10 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
+    "prisma": "^6.16.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
     "vite": "^7.1.2"
   }
 }
