@@ -1,6 +1,7 @@
 import Home from "../pages/home/Home";
 import About from "../pages/about/About";
 import Experience from "../pages/experience/Experience";
+import Project from "../pages/project/Project";
 import { NavLink } from "../components/navbar/navbar.types";
 
 export const navLinks: NavLink[] = [
@@ -15,6 +16,7 @@ export const appRoutes = [
   { path: "/", element: <Home /> },
   { path: "/about", element: <About /> },
   { path: "/experience", element: <Experience /> },
+  { path: "/projects", element: <Project /> },
   {
     path: "*",
     element: (

@@ -29,8 +29,8 @@
 }
 
 .scrolled {
-    background-color: rgba(78, 78, 78, 0.95);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* background-color: rgba(78, 78, 78, 0.95);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
 }
 
 .navLinks {

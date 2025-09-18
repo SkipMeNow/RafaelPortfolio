@@ -4,6 +4,7 @@ import "./mainLayout.css";
 import { NoiseBackground } from "../effacts/backgrounds/NoiseBackground";
 import { navLinks } from "../../config/routes.config";
 import "@fontsource/roboto";
+import { PopupProvider } from "../../contexts/popupWindow/popup.context";
 
 export function MainLayout() {
   return (
@@ -11,9 +12,10 @@ export function MainLayout() {
       <NoiseBackground opacity={0.1} blendMode="normal" baseFrequency={0.9} />
       <Navbar showThemeButton={true} links={navLinks} />
       <main className="main-layout__content">
-        <Outlet />
+        <PopupProvider>
+          <Outlet />
+        </PopupProvider>
       </main>
-      {/* Optional: <Footer /> */}
     </div>
   );
 }
